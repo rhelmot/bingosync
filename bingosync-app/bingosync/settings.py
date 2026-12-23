@@ -203,6 +203,7 @@ if "WS_SOCK" in os.environ:
 else:
     SOCKETS_PUBLISH_URL = "http://" + INTERNAL_SOCKETS_URL
 
+DEFAULT_AUTO_FIELD = "django.db.models.AutoField"
 
 # crispy forms confiuguration
 CRISPY_TEMPLATE_PACK = 'bootstrap3'
