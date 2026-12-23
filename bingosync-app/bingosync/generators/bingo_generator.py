@@ -5,11 +5,14 @@ import subprocess
 import re
 
 from bingosync.settings import GENERATOR_TIMEOUT_SECONDS
+from generators_v2.bg2_ccomm_v1 import CCommV1
+from generators_v2.bg2_ccomm_v2 import CCommV2
+from generators_v2.bg2_sinkout_royale import SinkoutRoyale
 
 
 logger = logging.getLogger(__name__)
 
-GEN_DIR = "generators"
+GEN_DIR = os.path.join("generators", "legacy_generator_jsons")
 GEN_NAME_TEMPL = "{}_generator.js"
 
 GEN_DIR_V2 = os.path.join("generators", "generator_jsons_v2")
@@ -19,14 +22,16 @@ PREFERRED_SIZE_RE = re.compile(r'generator-preferred-size: (\d)+')
 # Generator JSONs that use CComm v2 -- only custom for now
 CCOMM_V2_FORMATS = ["celeste_v2_custom"]
 
+CCOMM_V2_GAME_LOOKUP = {
+    "celeste_v2_sinkout_royale": "celeste_v2_solo_blackout"
+}
+
 def load_generator(game_name: str):
     if game_name.startswith("celeste_v2"):
-        from bingosync.generators.generators_v2.bingo_generator_2 import BingoGeneratorV2
-        from bingosync.generators.generators_v2.bg2_ccomm_v1 import CCommV1
-        from bingosync.generators.generators_v2.bg2_ccomm_v2 import CCommV2
-
         # first, find the generator json
         json_name = "celeste_v2_lockout" if game_name == "celeste_v2" else game_name
+        if game_name in CCOMM_V2_GAME_LOOKUP.keys():
+            json_name = CCOMM_V2_GAME_LOOKUP[game_name]
         json_name += ".json"
 
         board_json : str | None = None
@@ -36,6 +41,9 @@ def load_generator(game_name: str):
                 board_json = json_file.read()            
         except Exception:
             pass
+
+        if game_name == "celeste_v2_sinkout_royale":
+            return SinkoutRoyale(board_json)
 
         if game_name in CCOMM_V2_FORMATS:
             return CCommV2(board_json)
@@ -107,20 +115,23 @@ class BingoGenerator:
         js_command = "bingoGenerator(bingoList, " + json.dumps(opts) + ")"
         card = self.eval(js_command)
 
-        print(card)
-
         return process_card(card, seed, size)
 
 
 def process_card(card, seed, size):
+    if (isinstance(card, dict)):
+        seed = card['seed']
+        card = card['objectives']
+    
     # the regular SRL generator includes an extra null element at the front, so ignore that
-    
-    seed = card['seed']
-    card = card['objectives']
-    
     if len(card) == (size * size) + 1:
         card = card[1:]
     if len(card) != size * size:
         raise Exception("bad card length: " + str(len(card)) + ", card: " + str(card))
-    x = [{"name": goal.get("name", ""), "tier": goal.get("difficulty", "") or 0} for goal in card]
+    if isinstance(card[0], str):
+        # many non-celeste generators just have string lists for generators 
+        # and use simple_generator.js, which means the output card will just be list[str]
+        x = [{"name": goal or goal, "tier": 0} for goal in card]
+    else:
+        x = [{"name": goal.get("name", "") or goal, "tier": goal.get("difficulty", "") or 0} for goal in card]
     return seed, x

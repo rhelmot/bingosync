@@ -21,7 +21,7 @@ BASE_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 # Quick-start development settings - unsuitable for production
 # See https://docs.djangoproject.com/en/1.8/howto/deployment/checklist/
 
-IS_PROD = os.getenv('DEBUG', '').lower() not in ('1', 'yes')
+IS_PROD = False
 
 SECRET_KEY = os.getenv("SECRET_KEY", None if IS_PROD else '1234')
 ADMINS = os.getenv("ADMINS")
@@ -203,6 +203,7 @@ if "WS_SOCK" in os.environ:
 else:
     SOCKETS_PUBLISH_URL = "http://" + INTERNAL_SOCKETS_URL
 
+DEFAULT_AUTO_FIELD = "django.db.models.AutoField"
 
 # crispy forms confiuguration
 CRISPY_TEMPLATE_PACK = 'bootstrap3'

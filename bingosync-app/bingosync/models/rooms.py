@@ -5,7 +5,7 @@ from django.utils import timezone
 
 import datetime
 from uuid import uuid4
-from enum import Enum, unique
+from enum import Enum
 import math
 import urllib.parse
 
