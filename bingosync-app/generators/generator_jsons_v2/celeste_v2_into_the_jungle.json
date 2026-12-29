@@ -1,0 +1,1291 @@
+[
+  [
+    {
+      "name": "END PROLOGUE HOLDING A JELLY",
+      "types": [
+        "prologue"
+      ]
+    },
+    {
+      "name": "PROLOGUE SUPER SECRET COMF",
+      "types": [
+        "prologue"
+      ]
+    },
+    {
+      "name": "All Berries in 1A Start (6)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch1"
+      ]
+    },
+    {
+      "name": "All Berries in 1A Undergrowth (4)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch1"
+      ]
+    },
+    {
+      "name": "Verdant Trail Cassette",
+      "types": [
+        "cassette",
+        "ch1"
+      ]
+    },
+    {
+      "name": "Grabless 1A Start",
+      "types": [
+        "grabless",
+        "task",
+        "ch1",
+        "grablessCheckpoint"
+      ]
+    },
+    {
+      "name": "Get a 1-Up in 1A",
+      "types": [
+        "1up",
+        "berries"
+      ]
+    },
+    {
+      "name": "Hit the Kevin in 2A",
+      "types": [
+        "cutscene",
+        "progress",
+        "ch2"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Stun Plants 30 Times",
+      "types": [
+        "plants",
+        "ch1"
+      ]
+    },
+    {
+      "name": "Stun 5 Different Plants in 2 Chapters",
+      "types": [
+        "plants",
+        "plantsChapters"
+      ]
+    },
+    {
+      "name": "Find a Heart Torch in 2A",
+      "types": [
+        "heart",
+        "heartTorch",
+        "progress",
+        "ch2"
+      ]
+    },
+    {
+      "name": "Find Bald Oshiro in 1B",
+      "types": [
+        "task",
+        "ch1",
+        "bSide"
+      ]
+    },
+    {
+      "name": "All Berries in 1A Canopy (6)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch1"
+      ]
+    },
+    {
+      "name": "All Berries in 1A Emergent (5)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch1"
+      ]
+    },
+    {
+      "name": "Verdant Trail Blue Heart",
+      "types": [
+        "heart",
+        "ch1"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Computer Cutscene in 1A",
+      "types": [
+        "cutscene",
+        "ch1"
+      ]
+    },
+    {
+      "name": "Find two Heart Torches in 2A",
+      "types": [
+        "heart",
+        "heartTorch",
+        "progress",
+        "ch2"
+      ]
+    },
+    {
+      "name": "Spoopy Thicket Cassette",
+      "types": [
+        "cassette",
+        "ch2",
+        "progress"
+      ]
+    },
+    {
+      "name": "Spoopy Thicket Blue Heart",
+      "types": [
+        "heart",
+        "ch2",
+        "progress"
+      ]
+    },
+    {
+      "name": "Get a 1-Up in 2A",
+      "types": [
+        "1up",
+        "berries"
+      ]
+    },
+    {
+      "name": "Get a 1-Up in 2 Chapters",
+      "types": [
+        "1up",
+        "berries"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Stun Plants 40 Times",
+      "types": [
+        "plants"
+      ]
+    },
+    {
+      "name": "Find 3 real Comfy Spots",
+      "types": [
+        "comfy",
+        "progress",
+        "ch1"
+      ]
+    },
+    {
+      "name": "All Berries in 2A Start (5)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch2"
+      ]
+    },
+    {
+      "name": "2 Cassettes",
+      "types": [
+        "cassette",
+        "progress"
+      ]
+    },
+    {
+      "name": "Use 5 Binoculars in 2 Chapters",
+      "types": [
+        "binos"
+      ]
+    },
+    {
+      "name": "Verdant Trail B-Side",
+      "types": [
+        "chapter",
+        "bSide",
+        "ch1"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Stun 10 Different Plants in 2 Chapters",
+      "types": [
+        "plants",
+        "plantsChapters"
+      ]
+    },
+    {
+      "name": "Name the Spiders in 2A",
+      "types": [
+        "cutscene",
+        "progress",
+        "ch2"
+      ]
+    },
+    {
+      "name": "Scare a Spider with a Bino",
+      "types": [
+        "spiders",
+        "ch2",
+        "progress"
+      ]
+    },
+    {
+      "name": "All Berries in 2A The Veil (5)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch2"
+      ]
+    },
+    {
+      "name": "Grabless 1A Undergrowth",
+      "types": [
+        "grabless",
+        "task",
+        "ch1",
+        "grablessCheckpoint"
+      ]
+    },
+    {
+      "name": "Grabless 1A Canopy",
+      "types": [
+        "grabless",
+        "task",
+        "ch1",
+        "grablessCheckpoint"
+      ]
+    },
+    {
+      "name": "Grabless 1A Emergent",
+      "types": [
+        "grabless",
+        "task",
+        "ch1",
+        "grablessCheckpoint"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Stun Plants 50 Times",
+      "types": [
+        "plants"
+      ]
+    },
+    {
+      "name": "Scare two Different Spiders with Binos",
+      "types": [
+        "spiders",
+        "ch2",
+        "progress"
+      ]
+    },
+    {
+      "name": "Find 4 real Comfy Spots",
+      "types": [
+        "comfy",
+        "progress"
+      ]
+    },
+    {
+      "name": "Find 5 real Comfy Spots",
+      "types": [
+        "comfy",
+        "progress"
+      ]
+    },
+    {
+      "name": "3 Cassettes",
+      "types": [
+        "cassette"
+      ]
+    },
+    {
+      "name": "4 Winged Berries",
+      "types": [
+        "specialBerries",
+        "winged"
+      ]
+    },
+    {
+      "name": "Blue and Red Heart in Verdant Trail",
+      "types": [
+        "heart",
+        "ch1"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Read the Existential Crisis Poem in 2A",
+      "types": [
+        "cutscene",
+        "ch2"
+      ]
+    },
+    {
+      "name": "Find 7 real Comfy Spots",
+      "types": [
+        "comfy"
+      ]
+    },
+    {
+      "name": "All Berries in 2A Skittering (4)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch2"
+      ]
+    },
+    {
+      "name": "All Berries in 2A The Nest (4)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch2"
+      ]
+    },
+    {
+      "name": "2 Seeded Berries",
+      "types": [
+        "specialBerries",
+        "seeded",
+        "progress"
+      ]
+    },
+    {
+      "name": "Seeded Berry in 2 Chapters",
+      "types": [
+        "specialBerries",
+        "seeded"
+      ]
+    },
+    {
+      "name": "Complete 1A Start backwards",
+      "types": [
+        "backwards",
+        "task",
+        "ch1"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "20 Berries",
+      "types": [
+        "berries",
+        "totalBerries"
+      ]
+    },
+    {
+      "name": "Ancient Ruins Cassette",
+      "types": [
+        "cassette",
+        "ch3",
+        "progress"
+      ]
+    },
+    {
+      "name": "Ancient Ruins Blue Heart",
+      "types": [
+        "heart",
+        "ch3"
+      ]
+    },
+    {
+      "name": "Winged Berry in 2 Chapters",
+      "types": [
+        "specialBerries",
+        "winged"
+      ]
+    },
+    {
+      "name": "Grabless 2A",
+      "types": [
+        "grabless",
+        "task",
+        "ch2"
+      ]
+    },
+    {
+      "name": "2 Blue Hearts",
+      "types": [
+        "heart"
+      ]
+    },
+    {
+      "name": "3 Hearts",
+      "types": [
+        "heart"
+      ]
+    },
+    {
+      "name": "Use 5 Binoculars in 3 Chapters",
+      "types": [
+        "binos"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "All Berries in 3A Start (6)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch3"
+      ]
+    },
+    {
+      "name": "All Berries in 3A Skyward (5)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch3"
+      ]
+    },
+    {
+      "name": "5 Berries in 3 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    },
+    {
+      "name": "Complete 2 B-Sides",
+      "types": [
+        "chapter",
+        "bSide"
+      ]
+    },
+    {
+      "name": "Complete 3 A-Sides",
+      "types": [
+        "chapter",
+        "aSide"
+      ]
+    },
+    {
+      "name": "All Collectibles in 1A",
+      "types": [
+        "berries",
+        "ch1",
+        "fullClear"
+      ]
+    },
+    {
+      "name": "3 Blue Hearts",
+      "types": [
+        "heart"
+      ]
+    },
+    {
+      "name": "Spoopy Thicket B-Side",
+      "types": [
+        "chapter",
+        "bSide",
+        "ch2"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Scare a Spider with a Bino in 2 Chapters",
+      "types": [
+        "spiders",
+        "ch2"
+      ]
+    },
+    {
+      "name": "Chase the Granny Bird in 3A away",
+      "types": [
+        "cutscene",
+        "progress",
+        "ch3"
+      ]
+    },
+    {
+      "name": "Find 10 real Comfy Spots",
+      "types": [
+        "comfy"
+      ]
+    },
+    {
+      "name": "10 Berries in 2 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    },
+    {
+      "name": "3 Seeded Berries",
+      "types": [
+        "specialBerries",
+        "seeded"
+      ]
+    },
+    {
+      "name": "2 Hearts and 2 Cassettes",
+      "types": [
+        "heart",
+        "cassette"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Read a Library Hint in 2B",
+      "types": [
+        "arg",
+        "ch2",
+        "task"
+      ]
+    },
+    {
+      "name": "5 Berries in 4 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    },
+    {
+      "name": "25 Berries",
+      "types": [
+        "berries",
+        "totalBerries"
+      ]
+    },
+    {
+      "name": "4 Cassettes",
+      "types": [
+        "cassette"
+      ]
+    },
+    {
+      "name": "Blue and Red Heart in Spoopy Thicket",
+      "types": [
+        "heart",
+        "ch2"
+      ]
+    },
+    {
+      "name": "Use 5 Binoculars in 2 B-Sides",
+      "types": [
+        "bSide",
+        "binos"
+      ]
+    },
+    {
+      "name": "Use 3 Binoculars in 2 B-Sides",
+      "types": [
+        "bSide",
+        "binos"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Stun 3 Different Plants in 3 Chapters",
+      "types": [
+        "plants",
+        "plantsChapters"
+      ]
+    },
+    {
+      "name": "Find 12 real Comfy Spots",
+      "types": [
+        "comfy"
+      ]
+    },
+    {
+      "name": "All Berries in 3A Elevation (5)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch3"
+      ]
+    },
+    {
+      "name": "All Berries in 3A Remnants (4)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch3"
+      ]
+    },
+    {
+      "name": "4 Hearts",
+      "types": [
+        "heart"
+      ]
+    },
+    {
+      "name": "Use 10 Binoculars in 2 Chapters",
+      "types": [
+        "binos"
+      ]
+    },
+    {
+      "name": "Stun Plants 100 Times",
+      "types": [
+        "plants"
+      ]
+    },
+    {
+      "name": "Use 3 Binoculars in 3 B-Sides",
+      "types": [
+        "bSide",
+        "binos"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Talk to Flowey Marigold in 4A",
+      "types": [
+        "arg",
+        "ch4",
+        "task",
+        "cutscene"
+      ]
+    },
+    {
+      "name": "30 Berries",
+      "types": [
+        "berries",
+        "totalBerries"
+      ]
+    },
+    {
+      "name": "Winged Golden Berry (Grabless 1A)",
+      "types": [
+        "specialBerries",
+        "winged",
+        "task",
+        "grabless"
+      ]
+    },
+    {
+      "name": "Grabless 1A",
+      "types": [
+        "grabless",
+        "task",
+        "ch1"
+      ]
+    },
+    {
+      "name": "4 Seeded Berries",
+      "types": [
+        "specialBerries",
+        "seeded"
+      ]
+    },
+    {
+      "name": "Seeded Berry in 3 Chapters",
+      "types": [
+        "specialBerries",
+        "seeded"
+      ]
+    },
+    {
+      "name": "Use 5 Binoculars in 4 Chapters",
+      "types": [
+        "binos"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Kill 3 Theo Statues ",
+      "types": [
+        "theoStatues",
+        "ch4",
+        "progress"
+      ]
+    },
+    {
+      "name": "All Berries in 4A Start (4)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch4"
+      ]
+    },
+    {
+      "name": "All Berries in 4A Tunnels (5)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch4"
+      ]
+    },
+    {
+      "name": "All Collectibles in 2A",
+      "types": [
+        "berries",
+        "ch2",
+        "fullClear"
+      ]
+    },
+    {
+      "name": "5 Winged Berries",
+      "types": [
+        "specialBerries",
+        "winged"
+      ]
+    },
+    {
+      "name": "Grabless 3A Start",
+      "types": [
+        "grabless",
+        "task",
+        "ch3",
+        "grablessCheckpoint"
+      ]
+    },
+    {
+      "name": "Use 10 Binoculars in 3 Chapters",
+      "types": [
+        "binos"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Stun a Plant in 4 Chapters",
+      "types": [
+        "plants",
+        "plantsChapters"
+      ]
+    },
+    {
+      "name": "Break 5 Pots in 4A",
+      "types": [
+        "keys",
+        "heart",
+        "cassette",
+        "ch4",
+        "progress"
+      ]
+    },
+    {
+      "name": "Find 4 real Comfy Spots in 2 Chapters",
+      "types": [
+        "comfy",
+        "comfyChapters"
+      ]
+    },
+    {
+      "name": "Grabless 4A",
+      "types": [
+        "grabless",
+        "task",
+        "ch4"
+      ]
+    },
+    {
+      "name": "4 Blue Hearts",
+      "types": [
+        "heart"
+      ]
+    },
+    {
+      "name": "3 Hearts and 3 Cassettes",
+      "types": [
+        "heart",
+        "cassette"
+      ]
+    },
+    {
+      "name": "2 Blue and 2 Red Hearts",
+      "types": [
+        "hearts",
+        "blueRed",
+        "bSide"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "2 Keys in 4A",
+      "types": [
+        "keys",
+        "heart",
+        "cassette",
+        "ch4"
+      ]
+    },
+    {
+      "name": "All Berries in 4A Labyrinth (4)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch4"
+      ]
+    },
+    {
+      "name": "10 Berries in 3 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    },
+    {
+      "name": "35 Berries",
+      "types": [
+        "berries",
+        "totalBerries"
+      ]
+    },
+    {
+      "name": "Complete 2 A-Sides and 2 B-Sides",
+      "types": [
+        "chapter",
+        "bSide",
+        "aSide"
+      ]
+    },
+    {
+      "name": "Complete 1B Plants backwards",
+      "types": [
+        "backwards",
+        "task",
+        "ch1"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Unlock Lanterns in 5A",
+      "types": [
+        "progress",
+        "ch5"
+      ]
+    },
+    {
+      "name": "Break 8 Pots in 4A",
+      "types": [
+        "keys",
+        "ch4"
+      ]
+    },
+    {
+      "name": "Kill all 9 Theo Statues in 4A Labyrinth",
+      "types": [
+        "theoStatues",
+        "task",
+        "ch4"
+      ]
+    },
+    {
+      "name": "Kill 3 Theo Statues in 4B",
+      "types": [
+        "theoStatues",
+        "ch4"
+      ]
+    },
+    {
+      "name": "All Berries in 5A Reclamation (4)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch5"
+      ]
+    },
+    {
+      "name": "Complete 3 B-Sides",
+      "types": [
+        "chapter",
+        "bSide"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Break 15 Pots in 4A",
+      "types": [
+        "keys",
+        "arg",
+        "ch4"
+      ]
+    },
+    {
+      "name": "Kill 3 Theo Statues in 2 Chapters",
+      "types": [
+        "theoStatues",
+        "ch4"
+      ]
+    },
+    {
+      "name": "Complete 4 A-Sides",
+      "types": [
+        "chapter",
+        "aSide"
+      ]
+    },
+    {
+      "name": "Shifting Temple Cassette",
+      "types": [
+        "cassette",
+        "ch4",
+        "progress"
+      ]
+    },
+    {
+      "name": "Shifting Temple Blue Heart",
+      "types": [
+        "heart",
+        "ch4",
+        "progress"
+      ]
+    },
+    {
+      "name": "3 Blue and 3 Red Hearts",
+      "types": [
+        "hearts",
+        "blueRed",
+        "bSide"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "40 Berries",
+      "types": [
+        "berries",
+        "totalBerries"
+      ]
+    },
+    {
+      "name": "The Depths Cassette",
+      "types": [
+        "cassette",
+        "ch5"
+      ]
+    },
+    {
+      "name": "Grabless 3A Skyward",
+      "types": [
+        "grabless",
+        "task",
+        "ch3",
+        "grablessCheckpoint"
+      ]
+    },
+    {
+      "name": "4 Hearts and 4 Cassettes",
+      "types": [
+        "heart",
+        "cassette"
+      ]
+    },
+    {
+      "name": "Blue and Red Heart in Shifting Temple",
+      "types": [
+        "heart",
+        "ch4"
+      ]
+    },
+    {
+      "name": "Shifting Temple B-Side",
+      "types": [
+        "chapter",
+        "bSide",
+        "ch4"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Learn 3 Snake Facts in 5A",
+      "types": [
+        "snakeFacts",
+        "comfy",
+        "ch5",
+        "progress"
+      ]
+    },
+    {
+      "name": "Learn 4 Snake Facts in 5A",
+      "types": [
+        "snakeFacts",
+        "comfy",
+        "ch5",
+        "progress"
+      ]
+    },
+    {
+      "name": "All Collectibles in 4A",
+      "types": [
+        "berries",
+        "ch4",
+        "fullClear"
+      ]
+    },
+    {
+      "name": "Grabless 3A Elevation",
+      "types": [
+        "grabless",
+        "task",
+        "ch3",
+        "grablessCheckpoint"
+      ]
+    },
+    {
+      "name": "Grabless 3A Remnants",
+      "types": [
+        "grabless",
+        "task",
+        "ch3",
+        "grablessCheckpoint"
+      ]
+    },
+    {
+      "name": "5 Hearts",
+      "types": [
+        "heart",
+        "bSide"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Find the ARG Fish in 3B",
+      "types": [
+        "arg",
+        "ch3",
+        "task"
+      ]
+    },
+    {
+      "name": "Berry Altar Comfy Spot in 5A",
+      "types": [
+        "progress",
+        "ch5"
+      ]
+    },
+    {
+      "name": "Learn 5 Snake Facts in 5A",
+      "types": [
+        "snakeFacts",
+        "comfy",
+        "ch5"
+      ]
+    },
+    {
+      "name": "Learn 6 Snake Facts in 5A",
+      "types": [
+        "snakeFacts",
+        "comfy",
+        "ch5"
+      ]
+    },
+    {
+      "name": "15 Berries in 2 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    },
+    {
+      "name": "Use 3 Binoculars in The Depths",
+      "types": [
+        "binos",
+        "ch5"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Find 15 real Comfy Spots",
+      "types": [
+        "comfy"
+      ]
+    },
+    {
+      "name": "Find 4 real Comfy Spots in 3 Chapters",
+      "types": [
+        "comfy",
+        "comfyChapters"
+      ]
+    },
+    {
+      "name": "10 Berries in 4 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    },
+    {
+      "name": "The Depths Blue Heart",
+      "types": [
+        "heart",
+        "ch5"
+      ]
+    },
+    {
+      "name": "All Collectibles in 3A",
+      "types": [
+        "berries",
+        "ch3",
+        "fullClear"
+      ]
+    },
+    {
+      "name": "Ancient Ruins B-Side",
+      "types": [
+        "chapter",
+        "bSide",
+        "ch3"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Stun a Plant in 5 Chapters",
+      "types": [
+        "plants",
+        "plantsChapters"
+      ]
+    },
+    {
+      "name": "All Berries in 5A Vision (6)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch5"
+      ]
+    },
+    {
+      "name": "Blue and Red Heart in Ancient Ruins",
+      "types": [
+        "heart",
+        "ch3"
+      ]
+    },
+    {
+      "name": "6 Hearts",
+      "types": [
+        "heart",
+        "bSide"
+      ]
+    },
+    {
+      "name": "12 Berries in 4 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    },
+    {
+      "name": "10 Berries in 5A",
+      "types": [
+        "berries",
+        "ch5"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Learn all 7 Snake Facts in 5A",
+      "types": [
+        "snakeFacts",
+        "comfy",
+        "ch5"
+      ]
+    },
+    {
+      "name": "Find 18 real Comfy Spots",
+      "types": [
+        "comfy"
+      ]
+    },
+    {
+      "name": "All Berries in 5A Finale (4)",
+      "types": [
+        "berries",
+        "berriesCheckpoint",
+        "ch5"
+      ]
+    },
+    {
+      "name": "50 Berries",
+      "types": [
+        "berries",
+        "totalBerries"
+      ]
+    },
+    {
+      "name": "Complete 3 A-Sides and 3 B-Sides",
+      "types": [
+        "chapter",
+        "bSide",
+        "aSide"
+      ]
+    },
+    {
+      "name": "15 Berries in 3 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    }
+  ],
+  [
+    {
+      "name": "Grass is Lava in Finale of 5A",
+      "types": [
+        "task",
+        "ch5"
+      ]
+    },
+    {
+      "name": "60 Berries",
+      "types": [
+        "berries",
+        "totalBerries"
+      ]
+    },
+    {
+      "name": "Complete 4 B-Sides",
+      "types": [
+        "chapter",
+        "bSide"
+      ]
+    },
+    {
+      "name": "All Collectibles in 5A",
+      "types": [
+        "berries",
+        "ch5",
+        "fullClear"
+      ]
+    },
+    {
+      "name": "Grabless 3A",
+      "types": [
+        "grabless",
+        "task",
+        "ch3"
+      ]
+    },
+    {
+      "name": "The Depths B-Side",
+      "types": [
+        "chapter",
+        "bSide",
+        "ch5"
+      ]
+    },
+    {
+      "name": "10 Berries in 5 Chapters",
+      "types": [
+        "berries",
+        "berriesChapters"
+      ]
+    }
+  ]
+]

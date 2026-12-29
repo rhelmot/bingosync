@@ -381,6 +381,7 @@ class GameType(Enum):
     celeste_v2_alterego = 375
     celeste_v2_old_sitego = 376
     celeste_v2_sinkout_royale = 377
+    celeste_v2_into_the_jungle = 378
 
     def __str__(self):
         return self.short_name
@@ -564,6 +565,7 @@ MANUAL_GAME_GROUPS = {
             (GameType.celeste_v2_tic_tac_go, "Tic Tac Go", "Celeste Tic Tac Go"),
             (GameType.celeste_v2_old_sitego, "Old Sitego", "Celeste Old Sitego"),
             (GameType.celeste_v2_sinkout_royale, "Sinkout Royale", "Celeste Sinkout Royale"),
+            (GameType.celeste_v2_into_the_jungle, "Into the Jungle", "Celeste Into the Jungle")
         ],
     },
     GameType.crash_twinsanity: {
