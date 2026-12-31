@@ -13,7 +13,7 @@ import random
 import logging
 import urllib.parse
 
-from bingosync.settings import SOCKETS_URL, SOCKETS_PUBLISH_URL, IS_PROD
+from bingosync.settings import sockets_url, SOCKETS_PUBLISH_URL, IS_PROD
 from bingosync.generators import InvalidBoardException, GeneratorException
 from bingosync.forms import RoomForm, JoinRoomForm, GoalListConverterForm
 from bingosync.models.colors import Color
@@ -105,7 +105,7 @@ def room_view(request, encoded_room_uuid):
                     "room": room,
                     "game": room.current_game,
                     "player": player,
-                    "sockets_url": SOCKETS_URL,
+                    "sockets_url": sockets_url(request),
                     "new_card_form": new_card_form,
                     "temporary_socket_key": _create_temporary_socket_key(player)
                 }
@@ -122,7 +122,7 @@ def room_stream(request, encoded_room_uuid):
     params = {
         "room": room,
         "game": room.current_game,
-        "sockets_url": SOCKETS_URL,
+        "sockets_url": sockets_url(request),
         "temporary_socket_key": _create_anon_socket_key(room)
     }
     return render(request, "bingosync/stream.html", params)

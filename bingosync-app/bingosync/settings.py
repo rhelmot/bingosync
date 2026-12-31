@@ -192,10 +192,15 @@ STATIC_ROOT = os.getenv("STATIC_ROOT", os.path.join(os.path.dirname(BASE_DIR), '
 
 INTERNAL_SOCKETS_URL = "127.0.0.1:8888"
 
-if IS_PROD:
-    SOCKETS_URL = "wss://" + os.getenv("SOCKETS_DOMAIN", INTERNAL_SOCKETS_URL)
-else:
-    SOCKETS_URL = "ws://" + os.getenv("SOCKETS_DOMAIN", INTERNAL_SOCKETS_URL)
+# watch out!
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https")
+
+SOCKETS_URL = os.getenv("SOCKETS_DOMAIN", INTERNAL_SOCKETS_URL)
+def sockets_url(request):
+    if request.scheme == "https":
+        return "wss://" + SOCKETS_URL
+    else:
+        return "ws://" + SOCKETS_URL
 
 # used for publishing events from django to tornado, so can always go across localhost
 if "WS_SOCK" in os.environ:
